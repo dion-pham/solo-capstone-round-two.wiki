@@ -1,1 +1,1 @@
-AroundTwo is a full stack application clone, inspired by [Round Two]([https://roundtwostore.com/collections/shop-all](Round Two))
+AroundTwo is a full stack application clone, inspired by [Round Two](https://roundtwostore.com/collections/shop-all)
