@@ -20,8 +20,8 @@ AroundTwo is an e-commerce clone for users to log on to browse and purchase vint
 ## 3. Optional core feature - Product questions (CRUD)
 * Logged-in users can create, read, update, and delete questions that have in regards to a given item (item fit, will it shrink in the wash?, etc.)
 
-## 4. Optional core feature - Address List
-* Logged-in users can create, read, update, and delete the addresses that their orders can go to.
+## 4. Optional core feature - Wish List
+* Logged-in users can create, read, update, and delete a wish list of items they would want to purchase.
 
 # Partial Features
 
