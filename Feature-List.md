@@ -4,7 +4,7 @@ AroundTwo is an e-commerce clone for users to log on to browse and purchase vint
 # Full features
 
 ## 1. MVP - Purchase through cart (CRUD) / Order history (CRD)
-* Logged-in users can add items to their shopping cart, creating a new instance of that item in the cart. 
+* Logged-in users can add items to their shopping cart.
 * Logged-in users can view the items added to their cart. 
 * Logged-in users can update their cart to increase the quantity of a given item. 
 * Logged-in users can delete items from their cart. 
