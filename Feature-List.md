@@ -17,10 +17,10 @@ AroundTwo is an e-commerce clone for users to log on to browse and purchase vint
 ## 2. MVP - Reviews (CRUD)
 * Logged-in users can create, read, update and delete reviews on items that they have bought. 
 
-## 3. Product questions (CRUD)
+## 3. Optional core feature - Product questions (CRUD)
 * Logged-in users can create, read, update, and delete questions that have in regards to a given item (item fit, will it shrink in the wash?, etc.)
 
-## 4. Address List
+## 4. Optional core feature - Address List
 * Logged-in users can create, read, update, and delete the addresses that their orders can go to.
 
 # Partial Features
